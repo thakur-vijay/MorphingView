@@ -1,27 +1,24 @@
 // swift-tools-version: 6.4
-// The swift-tools-version declares the minimum version of Swift required to build this package.
 
 import PackageDescription
 
 let package = Package(
     name: "MorphingView",
+
     products: [
-        // Products define the executables and libraries a package produces, making them visible to other packages.
         .library(
             name: "MorphingView",
             targets: ["MorphingView"]
         ),
     ],
-    targets: [
-        // Targets are the basic building blocks of a package, defining a module or a test suite.
-        // Targets can depend on other targets in this package and products from dependencies.
-        .target(
-            name: "MorphingView",
-            swiftSettings: [
-                .enableUpcomingFeature("ApproachableConcurrency"),
-            ],
-        ),
 
+    targets: [
+        .binaryTarget(
+            name: "MorphingView",
+            url: "https://github.com/thakur-vijay/MorphingView/releases/download/1.0.5/MorphingView.xcframework.zip",
+            checksum: "324f0a236418d18e835b69ef463221c548f93c8999dfe86f0c121dba01642e44"
+        )
     ],
+
     swiftLanguageModes: [.v6]
 )
