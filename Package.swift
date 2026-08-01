@@ -15,8 +15,8 @@ let package = Package(
     targets: [
         .binaryTarget(
             name: "MorphingKit",
-            url: "https://github.com/thakur-vijay/MorphingView/releases/download/1.0.7/MorphingKit.xcframework.zip",
-            checksum: "55ac840828835547f979195e88c139a159cd1d2495a70426e96c951e48a46bbf"
+            url: "https://github.com/thakur-vijay/MorphingView/releases/download/1.0.8/MorphingKit.xcframework.zip",
+            checksum: "5d210b162fb5a93f14d22e068af7b3f629bcee87ea6446563228c34454dcce30"
         )
     ],
 
